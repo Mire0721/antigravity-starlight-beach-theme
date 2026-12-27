@@ -1,0 +1,57 @@
+{
+  "id": "gemini-starlight-beach-dark",
+  "label": "Gemini Starlight Beach",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0E1024",
+    "foreground": "#F3F2FF",
+    "primary": "#A78BFA",
+    "primaryForeground": "#0D0E1F",
+    "codeForeground": "#F9A8D4",
+    "sidebar": "#0A0C1B",
+    "card": "#161936",
+    "homeGlow": "#8B7BFF36",
+    "border": "#8DA2FB28",
+    "cardBorder": "#C4B5FD38",
+    "link": "#67E8F9",
+    "success": "#6EE7B7",
+    "warning": "#FCD34D",
+    "error": "#FB7185",
+    "sidebarStrong": "#070914",
+    "cardStrong": "#1C2042",
+    "borderStrong": "#8DA2FB52",
+    "cardBorderStrong": "#C4B5FD60"
+  },
+  "syntax": {
+    "comment": "#8E93C2",
+    "punctuation": "#B9BFE3",
+    "property": "#7DD3FC",
+    "deleted": "#FB7185",
+    "inserted": "#6EE7B7",
+    "tag": "#F472B6",
+    "constant": "#FCD34D",
+    "number": "#FCD34D",
+    "string": "#F9A8D4",
+    "attrName": "#C4B5FD",
+    "builtin": "#67E8F9",
+    "operator": "#DDD6FE",
+    "variable": "#EDE9FE",
+    "attrValue": "#F9A8D4",
+    "keyword": "#A78BFA",
+    "function": "#7DD3FC",
+    "className": "#FDE68A",
+    "regex": "#FDA4AF"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-dark.webp",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chat": {
+      "src": "assets/chat-dark.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}
